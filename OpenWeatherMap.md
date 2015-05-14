@@ -1,0 +1,1 @@
+OpenWeatherMap es un sitio web capaz de suministrar diferentes tipos de datos meteorológicos a través de un servicio WEB. Puede suministrar los datos en diferentes formatos (JSON, XML...) y puede suministrar datos de observaciones de tiempo real, datos históricos y predicciones.
